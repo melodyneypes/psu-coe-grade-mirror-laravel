@@ -1,0 +1,67 @@
+body{
+  background-image: url(/image/psu.jpg);
+  background-size: cover;
+}
+
+.container{
+  margin-top: 100px;
+}
+
+a{
+  text-decoration: none;
+}
+
+.card {
+  width: 320px;
+  height: 150px;
+  padding: 20px;
+  color: rgb(26, 25, 126);
+  background: linear-gradient(#dbe798, #dbe798) padding-box,
+              linear-gradient(145deg, transparent 35%,#1c33ff, #dcff40) border-box;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transform-origin: right bottom;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+  margin-left: 200px;
+  margin-top: 60px;
+  margin-right: 20px;
+  font-family: Impact;
+  letter-spacing: 2px;
+}
+
+.card .main-content {
+  flex: 1;
+}
+
+.card .header span:first-child {
+  font-weight: 600;
+  color: #717171;
+  margin-right: 4px;
+}
+
+.card .heading {
+  font-size: 24px;
+  margin: 24px 0 16px;
+  font-weight: 600;
+}
+
+.card .categories {
+  display: flex;
+  gap: 8px;
+}
+
+.card .categories span {
+  background-color: #8fdfff;
+  padding: 4px 8px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  border-radius: 50em;
+}
+
+.card:hover {
+  rotate: 8deg;
+}

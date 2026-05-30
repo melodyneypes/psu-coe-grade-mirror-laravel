@@ -1,0 +1,250 @@
+@font-face {
+    font-family: 'Wedding Text Regular';
+    src: url('../fonts/Wedding\ Text\ Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Arial Nova';
+    src: url('../fonts/ArialNova.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Arial Nova Bold';
+    src: url('../fonts/ArialNova-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Arial Greek';
+    src: url('../fonts/arial-greek-regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+body{
+    background-color: rgb(233, 233, 233);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.page{
+    background-color: white;
+    margin: 20px;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    width: 11.33in;
+    height: 12.38in;
+    justify-self: center;
+}
+
+p{
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+}
+.center{
+    margin-top: 40px;
+    text-align: center;
+}
+
+.republic{
+    font-family: 'Arial Nova';
+    font-size: 17px;
+    text-align: center;
+}
+
+.psu {
+    font-family: 'Wedding Text Regular';
+    font-size: 25px;
+}
+
+.logo{
+    display: flex;
+    width: 60px;
+    height: 60px;
+    margin-left: 700px;
+    overflow: hidden;
+    position: absolute;
+}
+
+.acc{
+    font-family: 'Wedding Text Regular';
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.pre{
+    font-family: 'Arial Nova Bold';
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.sem{
+    font-family: 'Arial Nova Bold';
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.second{
+    display: flex;
+    margin-left: 415px;
+    font-size: 15px;
+}
+
+.students{
+    display: flex;
+    margin-left: 115px;
+}
+
+.stud{
+    font-family: 'Arial Nova Bold';
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.id{
+    text-shadow: 0 0 1px #999999; 
+    border-bottom: 1px black solid;
+    display: block;
+    margin-left: 3px;
+    font-family: 'Arial Nova';
+    font-size: 17px;
+    margin-bottom: 5px
+}
+
+.name{
+    display: flex;
+    margin-left: 23px;
+    font-family: 'Arial Greek';
+    text-shadow: 0 0 1px #999999; 
+    font-size: 15px;
+}
+
+.value{
+    border-bottom: 1px black solid;
+}
+
+.title2{
+    margin-top: 5px;
+    display: flex;
+    margin-left: 23px;
+    font-family: 'Arial Greek';
+    text-shadow: 0 0 1px #999999; 
+    font-size: 12px;
+}
+
+.name2{
+    margin-top: 5px;
+    display: flex;
+    margin-left: 23px;
+    font-family: 'Arial Greek';
+    text-shadow: 0 0 1px #999999; 
+    font-size: 15px;
+}
+
+table{
+    margin-top: 20px;
+    font-family: 'Arial Greek';
+    border: black solid 1px;
+    font-size: 15px;
+    margin-left: 50px;
+}
+
+tr,td, th{
+    border: black solid 1px;
+}
+
+.mamamo{
+    font-family: 'Arial Nova';
+    font-size: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+hr{
+    border: none;
+    border-top: 2px dotted rgb(187, 187, 187);
+    width: 100%;
+}
+
+.students2{
+    display: flex;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+
+.stud2{
+    font-family: 'Arial Nova Bold';
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.id2{
+    text-shadow: 0 0 1px #999999; 
+    border-bottom: 1px black solid;
+    display: block;
+    margin-left: 3px;
+    font-family: 'Arial Nova';
+    font-size: 17px;
+    margin-bottom: 5px
+}
+
+.value2{
+    font-family: 'Arial Nova Bold';
+    font-size: 20px;
+    margin-left: 80px;
+    margin-top: 20px;
+    letter-spacing: 2px;
+}
+
+.lolamo{
+    font-family: 'Arial Greek';
+    font-size: 15px;
+    margin-left: 225px;
+    margin-top: 7px;
+}
+
+.watermarked {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+.watermarked::before {
+    content: "Fees shown are not be\A charged to the student\A but to CHED-Unifast ONLY";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    font-size: 3em;
+    font-family: 'Arial Nova Bold';
+    color: rgba(0, 0, 0, 0.1);
+    white-space: pre-line;
+    pointer-events: none;
+}
+
+.red-text {
+    color: red;
+}
+
+.black-text {
+    color: black;
+}
+
+.enrolled{
+    border-radius: 5px;
+    color: rgb(134, 63, 156);
+    margin-left: 180px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+    padding: 3px;
+    border: rgb(134, 63, 156) 2px solid;
+    overflow: hidden;
+    position: absolute;
+    display: flex;
+    font-size: 23px;
+    font-family: 'Arial Nova Bold';
+    letter-spacing: 2px;
+}
